@@ -30,7 +30,7 @@ TIQETS = ("https://www.tiqets.com/{lc}/reykjavik-attractions-c22/"
           "?partner=touringbee_limited-180893&amp;tq_campaign=reykjavikwalk")
 TIQETS_LC = {"en": "en", "fr": "fr", "de": "de", "es": "es",
              "it": "it", "pt": "pt", "pl": "en", "ru": "en"}
-BOOKING_CARS = "https://www.booking.com/cars/index.html?aid=1437498"
+BOOKING_CARS = "https://www.booking.com/cars/index.html?aid=1437498&label=reykjavikwalk"
 TB = ("https://touringbee.com/{path}/?wpam_id=40&amp;utm_source=reykjavikwalk"
       "&amp;utm_medium=referral&amp;utm_campaign=landing&amp;utm_content={slot}")
 

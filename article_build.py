@@ -104,7 +104,7 @@ def build(lang, key):
         GUIDES=home + C["slugs"]["guides"] + "/",
         BUY=B.bokun_attrs(), BUYLABEL=L["buy"],
         GYG=B.gyg(lang), TIQETS=B.tiqets(lang), OTA=OTA,
-        HOTELS="https://www.booking.com/searchresults.html?ss=Reykjavik&amp;dest_id=-2651804&amp;dest_type=city&amp;aid=1437498",
+        HOTELS="https://www.booking.com/searchresults.html?ss=Reykjavik&amp;dest_id=-2651804&amp;dest_type=city&amp;aid=1437498&amp;label=reykjavikwalk",
         STARS=stars, RATELABEL=L["rating_label"], PRICESUB=L["price_sub"],
         CHECKOUTNOTE=L["checkout_note"], OPENSHOP=L["open_shop"],
         TBPRODUCT=tb("product/reykjavik-city-walking-tour", "article_card"),
