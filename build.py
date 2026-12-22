@@ -636,3 +636,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+    sys.path.insert(0, str(pathlib.Path(__file__).parent / 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(str(OUT))

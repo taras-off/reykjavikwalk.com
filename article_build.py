@@ -203,3 +203,6 @@ if __name__ == "__main__":
                 print(f"{k} · {l}: {out}  ({n:,} символов, ~{w} слов)")
             except ModuleNotFoundError:
                 print(f"{k} · {l}: нет текста — пропущен")
+    sys.path.insert(0, str(pathlib.Path(__file__).parent / 'tools'))
+    import bokun_links                 # links to our other guides open the Bókun window (22 Dec 2026)
+    bokun_links.run(str(B.OUT))
